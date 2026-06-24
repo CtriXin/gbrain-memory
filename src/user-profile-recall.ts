@@ -54,7 +54,7 @@ export function recallUserProfile(goal: string, options?: { topN?: number }): Us
       return { entry, ...score };
     })
     .filter(s => s.relevance_score > 0.15)
-    .sort((a, b) => b.relevance_score - a.relevance_score)
+    .sort((a, b) => a.relevance_score - b.relevance_score)
     .slice(0, topN);
 
   return {
